@@ -26,9 +26,7 @@ latest_posts:
 
 <!-- **<span style="color:blue; font-size: 0.9em;">My personal homepage has moved to <a href="https://tensor2023.github.io" target="_blank">tensor2023.github.io</a>.</span>** -->
 
-I'm currently a Full-Stack AI Engineer at [Agent Arena](https://agent-arena.tech/).
-
-My primary research interest is developing learning architectures with stronger generalization. My long-standing fascination with neuroscience, together with my previous work on brain structure, continues to shape the questions that motivate my research.
+I'm currently a research engineer on the early-stage team at [Agent Arena](https://agent-arena.tech/).
 
 I graduated from Tongji University in July 2025 with a Bachelor's degree in Optoelectronic Information Science and Engineering. I previously conducted research as a visiting student in Prof. [Yuchuan Qiao](https://istbi.fudan.edu.cn/lnen/info/1158/2353.htm)'s group at Fudan University, collaborating with Prof. [Yonggang Shi](https://nicr.ini.usc.edu/) at the University of Southern California, and then worked as a research assistant at Westlake University, supervised by Prof. [Haibin Ling](https://haibinling.github.io/).
 
